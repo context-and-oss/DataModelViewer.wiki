@@ -43,7 +43,7 @@
 <hr/>
 
 <p align="center">
-  <sub height="20px"><code>Data Model Viewer</code> is developed in collaboration with</sub>
+  <sub height="20px"><code>Data Model Viewer</code> is a free time open source project by developers from</sub>
 </p>
 <p align="center">
   <img alt="image" height="28px" src="https://github.com/user-attachments/assets/eb9b972d-3bf5-4a24-8b9c-4f11a2120314" />
