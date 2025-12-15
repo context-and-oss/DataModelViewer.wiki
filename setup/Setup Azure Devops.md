@@ -72,6 +72,8 @@ Finally you must run the Pipeline. Afterwards go to your azure resource group at
 
 Go back to the app service overview and ensure it is running by going to the URL. Otherwise restart the service.
 
+![alt text](image.png)
+
 # Pitfalls (Q&A)
 - Did you remember step 5?
 - The used Azure subscription must have "Microsoft.Web" registered as a "Resource provider" (namespace) otherwise the deploy will fail.
