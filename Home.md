@@ -10,6 +10,9 @@
 
 <br/>
 
+> [!CAUTION]
+> The wiki is still being setup. Expect nonfunctional links and more. Please refer to the README for now.
+
 <!-- Navigation Badges -->
 <p align="center">
   <a href="/overview/What is Data Model Viewer">
