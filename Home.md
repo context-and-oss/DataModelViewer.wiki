@@ -12,15 +12,15 @@
 
 <!-- Navigation Badges -->
 <p align="center">
-  <a href="/setup">
-    <img src="https://img.shields.io/badge/Get_Started-3949ab?style=for-the-badge" alt="Get Started" />
+  <a href="/overview/What is Data Model Viewer">
+    <img src="https://img.shields.io/badge/Get_Started-3949ab?style=for-the-badge" alt="Overview" />
   </a>
   <br/>
-  <a href="/setup/pipeline">
+  <a href="/setup/Setup Azure Devops">
     <img src="https://img.shields.io/badge/Pipeline_Setup-0ea5e9?style=for-the-badge" alt="Pipeline Setup" />
   </a>
   <br/>
-  <a href="/setup/local">
+  <a href="/setup/Setup Local">
     <img src="https://img.shields.io/badge/Local_Setup-7c3aed?style=for-the-badge" alt="Local Setup" />
   </a>
   <br/>
