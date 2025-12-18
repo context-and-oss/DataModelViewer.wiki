@@ -27,23 +27,19 @@
     <img src="https://img.shields.io/badge/Local_Setup-7c3aed?style=for-the-badge" alt="Local Setup" />
   </a>
   <br/>
-  <a href="/advanced-features">
-    <img src="https://img.shields.io/badge/Advanced_Features-a78bfa?style=for-the-badge&labelColor=a78bfa&color=a78bfa" alt="Advanced Features" />
-  </a>
   <br/>
-  <a href="/advanced-features/ado">
-    <img src="https://img.shields.io/badge/Azure_DevOps_Integration-22c55e?style=for-the-badge" alt="Azure DevOps Integration" />
-  </a>
+  <b>Features:</b>
   <br/>
-  <a href="/advanced-features/scripts">
-    <img src="https://img.shields.io/badge/Tool_Scripts-f59e0b?style=for-the-badge&labelColor=f59e0b&color=f59e0b" alt="Tool Scripts" />
+  <a href="/delegateas/DataModelViewer/wiki/Microsoft-Entra-Authentication">
+    <img src="https://img.shields.io/badge/Microsoft_Entra_Authentication-a78bfa?style=for-the-badge&labelColor=a78bfa&color=a78bfa" alt="Microsoft Entra Authentication" />
   </a>
+  
 </p>
 
 <hr/>
 
 <p align="center">
-  <sub height="20px"><code>Data Model Viewer</code> is a free time open source project by developers from</sub>
+  <sub height="20px"><code>Data Model Viewer</code> is a free time, open source project by developers from</sub>
 </p>
 <p align="center">
   <img alt="image" height="28px" src="https://github.com/user-attachments/assets/eb9b972d-3bf5-4a24-8b9c-4f11a2120314" />
