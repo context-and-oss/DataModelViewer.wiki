@@ -1,7 +1,7 @@
 # Microsoft Entra ID Authentication
 If you want increased security and control over access to Data Model Viewer (DMV), you can use Microsoft SSO using Entra ID and even control access via Azure Security Groups.
 
-> [!INFO]
+> [!IMPORTANT]
 > Don't forget to update pipeline yaml files to newer version including new variables.
 
 ## Setup App Registration
