@@ -33,6 +33,18 @@
   <a href="/delegateas/DataModelViewer/wiki/Microsoft-Entra-Authentication">
     <img src="https://img.shields.io/badge/Microsoft_Entra_Authentication-a78bfa?style=for-the-badge&labelColor=a78bfa&color=a78bfa" alt="Microsoft Entra Authentication" />
   </a>
+  <br/>
+  <a href="/delegateas/DataModelViewer/wiki/Azure-DevOps-Wiki-Embedding">
+    <img src="https://img.shields.io/badge/Azure_DevOps_Wiki_Embedding-a78bfa?style=for-the-badge&labelColor=a78bfa&color=a78bfa" alt="Microsoft Entra Authentication" />
+  </a>
+  <br/>
+  <a href="/delegateas/DataModelViewer/wiki/Azure-DevOps-Integration">
+    <img src="https://img.shields.io/badge/Azure_DevOps_Integration-a78bfa?style=for-the-badge&labelColor=a78bfa&color=a78bfa" alt="Microsoft Entra Authentication" />
+  </a>
+  <br/>
+  <a href="/delegateas/DataModelViewer/wiki/WebResource-Metatagging">
+    <img src="https://img.shields.io/badge/WebResource_Metatagging-a78bfa?style=for-the-badge&labelColor=a78bfa&color=a78bfa" alt="Microsoft Entra Authentication" />
+  </a>
   
 </p>
 

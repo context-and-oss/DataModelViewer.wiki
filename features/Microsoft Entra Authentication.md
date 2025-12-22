@@ -2,7 +2,7 @@
 If you want increased security and control over access to Data Model Viewer (DMV), you can use Microsoft SSO using Entra ID and even control access via Azure Security Groups.
 
 > [!IMPORTANT]
-> Don't forget to update pipeline yaml files to newer version including new variables.
+> Don't forget to update pipeline yaml files to `2.3.0^` which includes new variables.
 
 ## Setup App Registration
 To get started, you must add a redirect URI to your app registration. Do this by navigating to your Azure Portal > Microsoft Entra ID > App registrations > _your app registration for dmv_ > Authentication (under Manage) > click `+ Add Redirict URI`.
