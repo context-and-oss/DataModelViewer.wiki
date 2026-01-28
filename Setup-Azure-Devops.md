@@ -40,6 +40,7 @@ Below table shows the available variables with a short description.
 |AzureServiceConnectionName|Required|Name of the Azure Resource Manager service connection created from ADO to Azure.|
 |AzureLocation|Required|Name of the location for the resource group in Azure (e.g. "westeurope" - not the display name which is "West Europe").|
 |AzureResourceGroupName|Required|Name of the Resource Group in Azure. If this matches an existing group in the location above that will be used for the DMV resources, if not a new resource group will be created.|
+|AzureServiceNameTemplate|Optional|Template to control naming of the Azure resources created (e.g. aa-d365ce-dev-dmv-{resourcetype}). Default is {resourcetype}-{WebsiteName}|
 |DataverseUrl|Required|URL for the Dataverse environment which the data model will be based on (e.g. "https://mySystem-dev.crm4.dynamics.com/").|
 |DataverseSolutionNames|Required|Comma-seperated list of solutionnames from above dataverse environment. Use the logical names (not display names).|
 |WebsiteName|Required|Used for the url of the web app presenting the data model to the user. The full URL will be in the format "https://wa-{WebsiteName}.azurewebsites.net/" and must be globally unique.|
