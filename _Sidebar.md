@@ -1,1 +1,2 @@
-[HOME](home)
+[Home](home)
+[Features](features)
