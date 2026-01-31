@@ -30,6 +30,10 @@
   <br/>
   <b>Features:</b>
   <br/>
+  <a href="/delegateas/DataModelViewer/wiki/Static-Code-Analysis">
+    <img src="https://img.shields.io/badge/Static_Code_Analysis-a78bfa?style=for-the-badge&labelColor=a78bfa&color=a78bfa" alt="Microsoft Entra Authentication" />
+  </a>
+  <br/>
   <a href="/delegateas/DataModelViewer/wiki/Microsoft-Entra-Authentication">
     <img src="https://img.shields.io/badge/Microsoft_Entra_Authentication-a78bfa?style=for-the-badge&labelColor=a78bfa&color=a78bfa" alt="Microsoft Entra Authentication" />
   </a>
