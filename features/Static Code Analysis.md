@@ -3,9 +3,9 @@
 To enable your team & integrators to more easily see dependencies to your team's codebase, we've introduced the static code analysis feature to allow walking trough the code for attribute usages. These dependencies are not visible in the Make portal as understanably Microsoft would not want to store or analyse your code or DLLs.
 
 > [!TIP]
-> Read about the technical limitation at [Plugin Analysis](../documentation/Plugin%20Analysis.md)
+> Read about the technical limitation at [Plugin Analysis](../documentation/Plugin-Analysis.md)
 
-Currently we've only implemented Plugin C# analysis, but expect Azure Function and WebResource analysis in the future. Note, that you can already enable WebResource analysis via [WebResource Metatagging](./WebResource%20Metatagging.md), which will be deprecated when the analaysis is moved to the generator.
+Currently we've only implemented Plugin C# analysis, but expect Azure Function and WebResource analysis in the future. Note, that you can already enable WebResource analysis via [WebResource Metatagging](./WebResource-Metatagging.md), which will be deprecated when the analaysis is moved to the generator.
 
 ## Setup Plugin Code Analysis
 
