@@ -122,4 +122,4 @@ Data Model Viewer can be deployed in multiple ways:
 Data Model Viewer is deployed through Azure DevOps pipelines and hosted on Azure App Service. Once deployed, you can:
 **Log in** using password or Microsoft EntraID authentication
 
-Ready to visualize your Dataverse metadata? Head to our [Setup Guide](/delegateas/DataModelViewer/wiki/setup/Setup.md) to deploy Data Model Viewer in your environment.
+Ready to visualize your Dataverse metadata? Head to our [Setup Guide](https://github.com/delegateas/DataModelViewer/wiki/setup/Setup.md) to deploy Data Model Viewer in your environment.

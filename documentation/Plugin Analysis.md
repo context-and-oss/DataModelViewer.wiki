@@ -3,7 +3,7 @@
 This document provides comprehensive documentation for the Generator's **static code analysis** system for Dataverse plugins. This system performs Roslyn-based static analysis of C# source code to detect which entity attributes are used by plugins, without requiring runtime execution.
 
 > [!NOTE] 
-> This analysis is separate from `PluginAnalyzer.cs`, which uses the SDK Step registrations from Dataverse metadata. This documentation covers the code-based static analysis approach enabled via feature [features: static code analysis](/delegateas/DataModelViewer/wiki/features/Static-Code-Analysis.md).
+> This analysis is separate from `PluginAnalyzer.cs`, which uses the SDK Step registrations from Dataverse metadata. This documentation covers the code-based static analysis approach enabled via feature [features: static code analysis](https://github.com/delegateas/DataModelViewer/wiki/features/Static-Code-Analysis.md).
 
 > [!CAUTION]
 > The analysis expects you to use [XrmContext](https://github.com/delegateas/XrmContext) for early-bound .NET types and same pluginregistration method as [XrmFramework](https://github.com/delegateas/XrmFramework) or [XrmBedrock](https://github.com/delegateas/XrmBedrock).

@@ -15,38 +15,38 @@
 
 <!-- Navigation Badges -->
 <p align="center">
-  <a href="/delegateas/DataModelViewer/wiki/What-is-Data-Model-Viewer">
+  <a href="https://github.com/delegateas/DataModelViewer/wiki/What-is-Data-Model-Viewer">
     <img src="https://img.shields.io/badge/Get_Started-3949ab?style=for-the-badge" alt="Overview" />
   </a>
   <br/>
-  <a href="/delegateas/DataModelViewer/wiki/Setup-Azure-Devops">
+  <a href="https://github.com/delegateas/DataModelViewer/wiki/Setup-Azure-Devops">
     <img src="https://img.shields.io/badge/Pipeline_Setup-0ea5e9?style=for-the-badge" alt="Pipeline Setup" />
   </a>
   <br/>
-  <a href="/delegateas/DataModelViewer/wiki/Setup-Local">
+  <a href="https://github.com/delegateas/DataModelViewer/wiki/Setup-Local">
     <img src="https://img.shields.io/badge/Local_Setup-7c3aed?style=for-the-badge" alt="Local Setup" />
   </a>
   <br/>
   <br/>
   <b>Features:</b>
   <br/>
-  <a href="/delegateas/DataModelViewer/wiki/Static-Code-Analysis">
+  <a href="https://github.com/delegateas/DataModelViewer/wiki/Static-Code-Analysis">
     <img src="https://img.shields.io/badge/Static_Code_Analysis-a78bfa?style=for-the-badge&labelColor=a78bfa&color=a78bfa" alt="Microsoft Entra Authentication" />
   </a>
   <br/>
-  <a href="/delegateas/DataModelViewer/wiki/Microsoft-Entra-Authentication">
+  <a href="https://github.com/delegateas/DataModelViewer/wiki/Microsoft-Entra-Authentication">
     <img src="https://img.shields.io/badge/Microsoft_Entra_Authentication-a78bfa?style=for-the-badge&labelColor=a78bfa&color=a78bfa" alt="Microsoft Entra Authentication" />
   </a>
   <br/>
-  <a href="/delegateas/DataModelViewer/wiki/Azure-DevOps-Wiki-Embedding">
+  <a href="https://github.com/delegateas/DataModelViewer/wiki/Azure-DevOps-Wiki-Embedding">
     <img src="https://img.shields.io/badge/Azure_DevOps_Wiki_Embedding-a78bfa?style=for-the-badge&labelColor=a78bfa&color=a78bfa" alt="Microsoft Entra Authentication" />
   </a>
   <br/>
-  <a href="/delegateas/DataModelViewer/wiki/Azure-DevOps-Integration">
+  <a href="https://github.com/delegateas/DataModelViewer/wiki/Azure-DevOps-Integration">
     <img src="https://img.shields.io/badge/Azure_DevOps_Integration-a78bfa?style=for-the-badge&labelColor=a78bfa&color=a78bfa" alt="Microsoft Entra Authentication" />
   </a>
   <br/>
-  <a href="/delegateas/DataModelViewer/wiki/WebResource-Metatagging">
+  <a href="https://github.com/delegateas/DataModelViewer/wiki/WebResource-Metatagging">
     <img src="https://img.shields.io/badge/WebResource_Metatagging-a78bfa?style=for-the-badge&labelColor=a78bfa&color=a78bfa" alt="Microsoft Entra Authentication" />
   </a>
   
