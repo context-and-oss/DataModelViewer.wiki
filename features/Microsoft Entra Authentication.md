@@ -18,6 +18,6 @@ If you have not already, we recommend you set the supported account types on the
 
 |Name|Requirement|Description|
 |--|--|--|
-|EnableEntraIdAuth|Optional|Boolean true/false(default) to enable Entra ID authentication, controlable by the organization. Read more about this feature under [features: entra id authentication](/features/entra-id-integration).|
-|EntraIdAllowedGroups|Optional|Comma-seperated list of object-ids for the Azure Groups allowed to login using OpenIDs OAuth2 authentication flow. Read more about this feature under [features: entra id authentication](/features/entra-id-integration).|
+|EnableEntraIdAuth|Optional|Boolean true/false(default) to enable Entra ID authentication, controlable by the organization. Read more about this feature under [features: entra id authentication](/delegateas/DataModelViewer/wiki/features/entra-id-integration).|
+|EntraIdAllowedGroups|Optional|Comma-seperated list of object-ids for the Azure Groups allowed to login using OpenIDs OAuth2 authentication flow. Read more about this feature under [features: entra id authentication](/delegateas/DataModelViewer/wiki/features/entra-id-integration).|
 |DisablePasswordAuth|Optional|Boolean true/false(default) to disable password login. **We don't recommend disabling passowrd authentication without setting EnableEntraIdAuth=true, as the site would be unreacable for the users.**|
