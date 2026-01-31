@@ -1,2 +1,2 @@
 [Home](home)
-[Features](features)
+[Features](Static-Code-Analysis)
