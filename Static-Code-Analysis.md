@@ -1,5 +1,7 @@
 # Static Code Analysis
 
+https://img.shields.io/badge/availability-alpha-brightgreen?style=for-the-badge
+
 To enable your team & integrators to more easily see dependencies to your team's codebase, we've introduced the static code analysis feature to allow walking trough the code for attribute usages. These dependencies are not visible in the Make portal as understanably Microsoft would not want to store or analyse your code or DLLs.
 
 > [!TIP]
