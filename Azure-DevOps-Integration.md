@@ -1,6 +1,8 @@
 # Azure DevOps Integration
 To save/share and have version control for you team's diagram, you can enable Azure DevOps integration to save/load to your respository. The pipeline automatically creates a Managed Identity (MI) for the App Service instance, so configuration is minimal.
 
+![Static Badge](https://img.shields.io/badge/availability-preview-green?style=for-the-badge)
+
 > [!IMPORTANT]
 > Don't forget to update pipeline yaml files to `2.2.0^` which includes new variables.
 
